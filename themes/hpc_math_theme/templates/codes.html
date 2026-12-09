@@ -1,7 +1,7 @@
 {% macro content(pages) %}
 <section id="code" class="feature">
     <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h1 class="page_title">Les codes proposés</h1>
+        <h1 class="page_title">{{ _('Les codes proposés') }}</h1>
         <div class="row">
             {%for p in pages %}
                 {% if p.category == 'code' %}
@@ -35,7 +35,7 @@
                             <div class="d-flex justify-content-center">
                                 <a href="{{ SITEURL }}/{{ p.url }}">
                                     <div class="btn_more">
-                                        <span>En savoir +</span>
+                                        <span>{{ _('En savoir +') }}</span>
                                         <i class="point"></i>
                                         <i class="point"></i>
                                         <i class="point"></i>

@@ -1,34 +1,31 @@
 {% macro content(pages) %}
 <section id="members" class="page members">
     <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <h1 class="page_title">Les membres de l'initiative</h1>
+        <h1 class="page_title">{{ _("Les membres de l'initiative") }}</h1>
     </div>
     <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="d-flex justify-content-center" data-aos="zoom-out" data-aos-delay="100">
             <ul id="portfolio-filters">
                 <li data-filter=".filter_researcher">
-                    <div class="btn_portfolio"><span class="btn_title">Chercheurs</span></div>
+                    <div class="btn_portfolio"><span class="btn_title">{{ _('Chercheurs') }}</span></div>
                 </li>
                 <li data-filter=".filter_associate">
-                    <div class="btn_portfolio"><span class="btn_title">Chercheurs
-                            associés</span></div>
+                    <div class="btn_portfolio"><span class="btn_title">{{ _('Chercheurs associés') }}</span></div>
                 </li>
                 <li data-filter=".filter_engineer">
-                    <div class="btn_portfolio"><span class="btn_title">Ingénieurs</span></div>
+                    <div class="btn_portfolio"><span class="btn_title">{{ _('Ingénieurs') }}</span></div>
                 </li>
                 <li data-filter=".filter_phd">
-                    <div class="btn_portfolio"><span class="btn_title">Doctorants</span></div>
+                    <div class="btn_portfolio"><span class="btn_title">{{ _('Doctorants') }}</span></div>
                 </li>
                 <li data-filter=".filter_postdoc">
-                    <div class="btn_portfolio"><span class="btn_title">Post
-                            doctorants</span></div>
+                    <div class="btn_portfolio"><span class="btn_title">{{ _('Post doctorants') }}</span></div>
                 </li>
                 <li data-filter=".filter_valo">
-                    <div class="btn_portfolio"><span class="btn_title">Valoristion
-                            et management</span></div>
+                    <div class="btn_portfolio"><span class="btn_title">{{ _('Valoristion et management') }}</span></div>
                 </li>
                 <li data-filter="*" class="filter-active">
-                    <div class="btn_portfolio"><span class="btn_title">Tous</span></div>
+                    <div class="btn_portfolio"><span class="btn_title">{{ _('Tous') }}</span></div>
                 </li>
             </ul>
         </div>
@@ -48,7 +45,7 @@
                         </h2>
                         <div class="member_photo"> <img src="{{ p.image }}" class="img-fluid" alt></div>
                         <div class="member_infos">
-                            <h3 class="fonction"> {{ p.fonction }} </h3>
+                            <h3 class="fonction"> {{ CONTENT_METADATA_TRANSLATIONS.get(p.fonction | trim, p.fonction) }} </h3>
                             {{ p.content }}
                         </div>
                     </a>

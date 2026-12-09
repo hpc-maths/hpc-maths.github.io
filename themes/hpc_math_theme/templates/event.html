@@ -1,4 +1,5 @@
 {% macro content(page) %}
+{% set place = CONTENT_METADATA_TRANSLATIONS.get(page.place | trim, page.place) %}
 
 <section id="event-details" class="event-details">
     <div class="container">
@@ -6,13 +7,13 @@
         <ul>
         {% if page.speaker %} 
         {% set speakers = page.speaker.split(',') %} 
-        <li><strong>Intervenant{%+ if speakers | length > 1 -%}s{% endif %} :</strong> {{ speakers | join(', ') }}</li>
+        <li><strong>{{ ngettext('Intervenant :', 'Intervenants :', speakers | length) }}</strong> {{ speakers | join(', ') }}</li>
         {% endif %}
         {% if page.date %}
-        <li><strong>Date :</strong> {{ page.date.strftime('le %d-%m-%Y à partir de %Hh%M') }}</li>
+        <li><strong>{{ _('Date :') }}</strong> {{ page.date.strftime(_('le %d-%m-%Y à partir de %Hh%M')) }}</li>
         {% endif %}
         {% if page.place %}
-        <li><strong>Lieu :</strong> {{ page.place }}</li>
+        <li><strong>{{ _('Lieu :') }}</strong> {{ place }}</li>
         {% endif %}
         </ul>
     </div>
@@ -20,16 +21,17 @@
 
         <div class="row gy-4">
 
-            {{ page.content }}
+            {# The abstract heading comes from the content files, in French. #}
+            {{ page.content | replace(">Résumé de l'exposé<", ">" ~ _("Résumé de l'exposé") ~ "<") }}
 
-            <a href="#" class="ics" >Ajouter l'événement à l'agenda (ics) <i class="bi bi-calendar2-week" ></i></a>
+            <a href="#" class="ics" >{{ _("Ajouter l'événement à l'agenda (ics)") }} <i class="bi bi-calendar2-week" ></i></a>
         </div>
     </div>
 </section>
 
-<script type="text/javascript" src="{{ SITEURL }}/theme/js/event_ics.js" ></script>
+<script type="text/javascript" src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/event_ics.js" ></script>
 <script>
-add_ics_link( document.getElementsByClassName('ics')[0], "{{ page.title }}", "{{ page.date.strftime('%Y%m%dT%H%M00') }}", "{{ page.date.strftime('%Y%m%dT%H%M00') }}", "{{ page.place }}", "{{ page.speaker }}", "{{ SITEURL }}/{{ page.url }}" );
+add_ics_link( document.getElementsByClassName('ics')[0], "{{ page.title }}", "{{ page.date.strftime('%Y%m%dT%H%M00') }}", "{{ page.date.strftime('%Y%m%dT%H%M00') }}", "{{ place }}", "{{ page.speaker }}", "{{ SITEURL }}/{{ page.url }}" );
 </script>
 
 {% endmacro %}

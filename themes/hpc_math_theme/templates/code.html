@@ -2,7 +2,7 @@
 {% set list1 = page.content.split('<break>') %}
     <section class="page code">
         <div class="container" data-aos="fade-up" data-aos-delay="100">
-            <h1 class="page_title">Logiciel {{page.title}}</h1>
+            <h1 class="page_title">{% trans title=page.title %}Logiciel {{ title }}{% endtrans %}</h1>
         </div>
         <div class="container" data-aos="fade-up">
             <div class="row">

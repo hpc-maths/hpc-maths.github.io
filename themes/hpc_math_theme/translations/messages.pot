@@ -1,0 +1,266 @@
+# Translations template for HPC@Maths.
+# Copyright (C) 2026 ORGANIZATION
+# This file is distributed under the same license as the HPC@Maths project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: HPC@Maths VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-09 13:20+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#: templates/base.html
+msgid "membres"
+msgstr ""
+
+#: templates/base.html
+msgid "contacts"
+msgstr ""
+
+#: templates/base.html
+msgid "logo HPC@Maths"
+msgstr ""
+
+#: templates/base.html
+msgid "Design réalisé par"
+msgstr ""
+
+#: templates/base.html
+msgid "Centre de Mathémathiques Appliquées"
+msgstr ""
+
+#: templates/base.html
+msgid "Réseaux sociaux"
+msgstr ""
+
+#: templates/base.html
+msgid "Tous droits réservés"
+msgstr ""
+
+#: templates/base.html
+msgid "Haut"
+msgstr ""
+
+#: templates/code.html
+#, python-format
+msgid "Logiciel %(title)s"
+msgstr ""
+
+#: templates/codes.html
+msgid "Les codes proposés"
+msgstr ""
+
+#: templates/codes.html templates/index.html
+msgid "En savoir +"
+msgstr ""
+
+#: templates/enseignements.html
+msgid "Enseignement et offre de cours"
+msgstr ""
+
+#: templates/enseignements.html
+msgid "Un ensemble d'enseignements a été créé afin de former les étudiants au domaine de l'analyse numérique et du HPC dans le but de les amener au plus près des compétences nécessaires à l'innovation dans ce domaine riche et en pleine évolution."
+msgstr ""
+
+#: templates/event.html
+msgid "Intervenant :"
+msgid_plural "Intervenants :"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/event.html
+msgid "Date :"
+msgstr ""
+
+#: templates/event.html
+#, python-format
+msgid "le %d-%m-%Y à partir de %Hh%M"
+msgstr ""
+
+#: templates/event.html
+msgid "Lieu :"
+msgstr ""
+
+#: templates/event.html
+msgid "Résumé de l'exposé"
+msgstr ""
+
+#: templates/event.html
+msgid "Ajouter l'événement à l'agenda (ics)"
+msgstr ""
+
+#: templates/events.html
+msgid "Événements"
+msgstr ""
+
+#: templates/events.html
+msgid "Cette page réunit toutes les informations concernant les événements promus par l'équipe."
+msgstr ""
+
+#: templates/events.html
+msgid "Il est possible de s'abonner aux évènements via le lien"
+msgstr ""
+
+#: templates/events.html
+msgid "Abonnez-vous à ce lien plutôt que d'importer le fichier : votre agenda recevra alors automatiquement les nouveaux séminaires. Avec Google Agenda, utilisez « Autres agendas &gt; À partir de l'URL » et collez l'adresse ci-dessus. La mise à jour peut prendre quelques heures."
+msgstr ""
+
+#: templates/events.html
+#, python-format
+msgid "%d-%m-%Y / %Hh%M"
+msgstr ""
+
+#: templates/events.html
+msgid "Intervenant:"
+msgid_plural "Intervenants:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/events.html
+msgid "Lieu:"
+msgstr ""
+
+#: templates/events.html
+msgid "Évènements passés :"
+msgstr ""
+
+#: templates/index.html
+msgid "CALCUL SCIENTIFIQUE<br> ET HAUT POTENTIEL DE CALCUL"
+msgstr ""
+
+#: templates/index.html
+msgid "Centre de Mathématiques Appliquées<br> de l'&Eacute;cole Polytechnique"
+msgstr ""
+
+#: templates/index.html
+msgid "Présentation"
+msgstr ""
+
+#: templates/index.html
+msgid "L’initiative HPC@Maths a pour but de développer au sein du <a href=\"https://portail.polytechnique.edu/cmap/fr/page-daccueil\">Centre de Mathématiques Appliquées</a> une compétence en Calcul Scientifique et Calcul Haute Performance (HPC) articulée avec les axes d’excellence du laboratoire en mathématiques."
+msgstr ""
+
+#: templates/index.html
+msgid "Cette compétence permet de créer un pôle visible dans le domaine de la modélisation mathématique et numérique, couplé au calcul scientifique et intensif, point d’interaction forte et de transfert efficace vers les entreprises et en particulier les PME et ETI. Le calcul haute performance bien coordonné aux avancées en recherche dans le domaine des mathématiques est un fort vecteur d’innovation."
+msgstr ""
+
+#: templates/index.html
+msgid "La stratégie du projet repose sur la construction d’un cercle vertueux : Recherche - Formation (élèves) - Partenariats et s’appuie sur le développement innovant d’algorithmes mathématiques de dernière génération pour le calcul et le HPC."
+msgstr ""
+
+#: templates/index.html
+msgid "Les quatre niveaux d'actions du projet"
+msgstr ""
+
+#: templates/index.html
+msgid "potentiel<br> de recherche"
+msgstr ""
+
+#: templates/index.html
+msgid "Développement d’un potentiel de recherche par recrutement d’enseignants chercheurs et de chercheurs et mise en place d’une équipe d’ingénieurs de recherche de haut niveau"
+msgstr ""
+
+#: templates/index.html
+msgid "moyens<br> de calculs"
+msgstr ""
+
+#: templates/index.html
+msgid "Contribution à la mise en place de moyens de calculs mutualisés et d’un mésocentre de Calcul et de Données et d'un JupyterHub"
+msgstr ""
+
+#: templates/index.html
+msgid "Filière <br> d'enseignement"
+msgstr ""
+
+#: templates/index.html
+msgid "Mise en place progressive d’une filière d’enseignement dédiée et d’une interaction forte avec les élèves dans le domaine de recherche et avec une interaction avec les entreprises"
+msgstr ""
+
+#: templates/index.html
+msgid "Interface<br> entrepreneuriale"
+msgstr ""
+
+#: templates/index.html
+msgid "Développement d’une interface avec les entreprises en utilisant les divers outils à disposition au sein de l’Ecole et de la communauté. Communication autour de l’initiative."
+msgstr ""
+
+#: templates/index.html
+msgid "GÉNÈSE DU PROJET"
+msgstr ""
+
+#: templates/index.html
+msgid "L'initiative HPC@Maths a été initiée par la Fondation de l'École polytechnique en interaction avec François Alouges dès 2016 avec pour objectif de renforcer les recherches dans le domaine du calcul haute performance (HPC) à l'École. Le contour du projet s'est précisé avec le recrutement de Marc Massot en 2017; il s'est focalisé sur l'interaction entre recherche innovante en mathématiques appliquées et HPC, un vecteur d'innovation pour les entreprises, et en particulier, les PME. Le projet est porté depuis 2020 par Marc Massot et depuis 2022 par Loïc Gouarin et Marc Massot."
+msgstr ""
+
+#: templates/index.html
+msgid "Le projet est supporté par l’&Eacute;cole polytechnique dans le cadre de la Fondation de l’&Eacute;cole polytechnique"
+msgstr ""
+
+#: templates/index.html
+msgid "Logo de la Fondation de l'X"
+msgstr ""
+
+#: templates/member.html
+msgid "Accueil"
+msgstr ""
+
+#: templates/member.html
+msgid "Membres"
+msgstr ""
+
+#: templates/members.html
+msgid "Les membres de l'initiative"
+msgstr ""
+
+#: templates/members.html
+msgid "Chercheurs"
+msgstr ""
+
+#: templates/members.html
+msgid "Chercheurs associés"
+msgstr ""
+
+#: templates/members.html
+msgid "Ingénieurs"
+msgstr ""
+
+#: templates/members.html
+msgid "Doctorants"
+msgstr ""
+
+#: templates/members.html
+msgid "Post doctorants"
+msgstr ""
+
+#: templates/members.html
+msgid "Valoristion et management"
+msgstr ""
+
+#: templates/members.html
+msgid "Tous"
+msgstr ""
+
+#: templates/page.html
+msgid "Les autres codes proposés"
+msgstr ""
+
+#: templates/partners.html
+msgid "PARTENAIRES ET PROJETS COLLABORATIFS"
+msgstr ""
+
+#: templates/partners.html
+msgid "NOS PROJETS ENTREPRENEURIAUX AVEC LA SOciété QUANTSTACK"
+msgstr ""
+
+#: templates/partners.html
+msgid "L'initiative HPC@Maths et la société QuantStack ont des niveaux d’expertise dans des domaines très variés et complémentaires. La collaboration scientifique permet d’enrichir les logiciels open source développés par QuantStack, de mettre à la disposition de la communauté de nouvelles méthodes numériques et de nouveaux algorithmes à la pointe des recherches actuelles, de répondre à des problématiques d’industriels faisant intervenir des mathématiques appliquées."
+msgstr ""
+

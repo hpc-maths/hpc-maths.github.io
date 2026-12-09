@@ -1,16 +1,17 @@
 {% macro content(pages) %}
 <section id="events" class="events">
-    <h1 class="page_title">Événements</h1>
+    <h1 class="page_title">{{ _('Événements') }}</h1>
     <div class="container" data-aos="fade-up">
-        <p class="well">Cette page réunit toutes les informations concernant les
-            événements promus par l'équipe.</p>
-        <p>Il est possible de s'abonner aux évènements via le lien <a
-                href="{{ SITE_DOMAIN|replace('https://', 'webcal://') }}{{ SITEURL }}/hpcmaths_seminars.ics">{{ SITE_DOMAIN }}{{
-                SITEURL }}/hpcmaths_seminars.ics <i class="bi bi-calendar2-week"></i></a></p>
-        <p class="text-muted small">Abonnez-vous à ce lien plutôt que d'importer le fichier : votre agenda
+        <p class="well">{% trans trimmed %}Cette page réunit toutes les informations concernant les
+            événements promus par l'équipe.{% endtrans %}</p>
+        {# The calendar feed is generated once, at the root of the main site. #}
+        <p>{{ _("Il est possible de s'abonner aux évènements via le lien") }} <a
+                href="{{ SITE_DOMAIN|replace('https://', 'webcal://') }}{{ main_siteurl }}/hpcmaths_seminars.ics">{{ SITE_DOMAIN }}{{
+                main_siteurl }}/hpcmaths_seminars.ics <i class="bi bi-calendar2-week"></i></a></p>
+        <p class="text-muted small">{% trans trimmed %}Abonnez-vous à ce lien plutôt que d'importer le fichier : votre agenda
             recevra alors automatiquement les nouveaux séminaires. Avec Google Agenda, utilisez
             « Autres agendas &gt; À partir de l'URL » et collez l'adresse ci-dessus. La mise à jour
-            peut prendre quelques heures.</p>
+            peut prendre quelques heures.{% endtrans %}</p>
 
         {%for p in pages|sort(attribute='date', reverse=True) %}
         {% if p.category == 'event' %}
@@ -18,7 +19,7 @@
             <div class="event_title {{ p.bgcolor }}">
                 <a href="{{ SITEURL }}/{{ p.url }}">
                     <h2 class="section_title">
-                        {{ p.date.strftime('%d-%m-%Y / %Hh%M') }} -
+                        {{ p.date.strftime(_('%d-%m-%Y / %Hh%M')) }} -
                         {{ p.title }}
                     </h2>
                 </a>
@@ -26,14 +27,14 @@
             {% if p.speaker %}
             {% set speakers = p.speaker.split(',') %}
             <p>
-                <strong>Intervenant{%+ if speakers | length > 1 -%}s{% endif %}:</strong> {{ speakers | join(', ') }}
+                <strong>{{ ngettext('Intervenant:', 'Intervenants:', speakers | length) }}</strong> {{ speakers | join(', ') }}
             </p>
             {% endif %}
             <p>
-                <strong>Lieu:</strong> {{ p.place }}
+                <strong>{{ _('Lieu:') }}</strong> {{ CONTENT_METADATA_TRANSLATIONS.get(p.place | trim, p.place) }}
             </p>
             <p>
-                {{ p.shortdescription }}
+                {{ CONTENT_METADATA_TRANSLATIONS.get(p.shortdescription | trim, p.shortdescription) }}
             </p>
         </div>
         {% endif %}
@@ -44,7 +45,7 @@
 <script>
     let title_past = document.createElement("h3");
     title_past.classList.add("subtitle");
-    title_past.innerText = "Évènements passés :";
+    title_past.innerText = "{{ _('Évènements passés :') }}";
 
     let now = Date.now();
 

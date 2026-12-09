@@ -13,6 +13,8 @@ python -m http.server --directory public
 
 The site is then available at <http://localhost:8000/>.
 
+The English version is generated in `public/en/`; [TRANSLATING.md](TRANSLATING.md) explains how its texts are translated.
+
 ## Deployment
 
 Every push to `master` runs `.github/workflows/pages.yml`, which builds the site and publishes it. Pull requests only run the build.

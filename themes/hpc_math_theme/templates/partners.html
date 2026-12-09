@@ -34,7 +34,7 @@
 {% macro content() %}
 <section id="partenaires" class="partenaires">
     <div class="container" data-aos="fade-up">
-        <h1 class="page_title">PARTENAIRES ET PROJETS COLLABORATIFS</h1>
+        <h1 class="page_title">{{ _('PARTENAIRES ET PROJETS COLLABORATIFS') }}</h1>
     </div>
     {% for group in PARTNERS.keys() %}
         <section class="portfolio-details"  data-aos="fade-up">
@@ -62,10 +62,10 @@
                 </div>
                 <div class="col-lg-6">
                     <div class="portfolio-description">
-                        <h2 class="section_title text-left">NOS PROJETS ENTREPRENEURIAUX AVEC LA SOciété QUANTSTACK</h2>
+                        <h2 class="section_title text-left">{{ _('NOS PROJETS ENTREPRENEURIAUX AVEC LA SOciété QUANTSTACK') }}</h2>
                             <p> <a class="partenaire-link" href="https://quantstack.net">QUANTSTACK</a> | <a class="partenaire-link" href="https://portail.polytechnique.edu/cmap/fr/page-daccueil">CMAP</a></p>
-                            <p> L'initiative HPC@Maths et la société QuantStack ont des niveaux d’expertise dans des domaines très variés
-                                et complémentaires. La collaboration scientifique permet d’enrichir les logiciels open source développés par QuantStack, de mettre à la disposition de la communauté de nouvelles méthodes numériques et de nouveaux algorithmes à la pointe des recherches actuelles, de répondre à des problématiques d’industriels faisant intervenir des mathématiques appliquées. </p>
+                            <p> {% trans trimmed %}L'initiative HPC@Maths et la société QuantStack ont des niveaux d’expertise dans des domaines très variés
+                                et complémentaires. La collaboration scientifique permet d’enrichir les logiciels open source développés par QuantStack, de mettre à la disposition de la communauté de nouvelles méthodes numériques et de nouveaux algorithmes à la pointe des recherches actuelles, de répondre à des problématiques d’industriels faisant intervenir des mathématiques appliquées.{% endtrans %} </p>
                             {# <div class="d-flex"> <a href="quantstack_cmap.html">
                             <div class="btn_more"><span>En savoir +</span><i class="point"></i><i class="point"></i><i class="point"></i></div>
                             </a> </div> #}

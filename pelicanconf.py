@@ -23,6 +23,9 @@ PLUGINS = ["i18n_subsites", "code_directive"]
 
 JINJA_ENVIRONMENT = {"extensions": ["jinja2.ext.i18n"]}
 I18N_TEMPLATES_LANG = "fr"
+# Old-style gettext: the translated strftime formats contain "%" and must not
+# be %-formatted by Jinja (new-style gettext would raise on them).
+I18N_GETTEXT_NEWSTYLE = False
 
 # Theme
 THEME = "themes/hpc_math_theme"
@@ -203,6 +206,83 @@ PARTNERS = {
     },
 }
 
+# Translations of repeated metadata values (event venues and descriptions,
+# member positions), keyed by the French value as written in the content
+# files. Empty on the French site; filled in the English sub-site below.
+# Values absent from the dictionary are displayed unchanged.
+CONTENT_METADATA_TRANSLATIONS = {}
+
+# English sub-site, generated in public/en/ by the i18n_subsites plugin.
+# Template strings are translated by the gettext catalogue in
+# themes/hpc_math_theme/translations/en/ (see TRANSLATING.md).
+I18N_SUBSITES = {
+    "en": {
+        # Content images are referenced by relative paths (../images/...),
+        # so the sub-site needs its own copy of them.
+        "STATIC_PATHS": ["images"],
+        "MENUITEMS": [
+            ("Overview", "/index.html"),
+            ("Codes", "/pages/codes.html"),
+            ("Teaching", "/pages/enseignements.html"),
+            ("Research", "/pages/recherche.html"),
+            ("Events", "/pages/events.html"),
+            ("Partners", "/pages/partenaires.html"),
+            ("Resources", "/pages/ressources.html"),
+        ],
+        "CONTENT_METADATA_TRANSLATIONS": {
+            # Event venues
+            "Salle de conférence CMAP (aile5, 2e étage)": "CMAP conference room (wing 5, 2nd floor)",
+            "Salle de conférence du CMAP (aile 5, 2e étage)": "CMAP conference room (wing 5, 2nd floor)",
+            "Salle de conférence du CMAP - Ecole polytechnique": "CMAP conference room - École polytechnique",
+            "Salle de conférence du CMAP - École polytechnique": "CMAP conference room - École polytechnique",
+            "Salle de séminaires - CMAP - Ecole polytechnique": "Seminar room - CMAP - École polytechnique",
+            "Salle de conférence - CMLS - Ecole polytechnique": "Conference room - CMLS - École polytechnique",
+            "Salle Jean Lascoux - CPHT - Ecole polytechnique": "Jean Lascoux room - CPHT - École polytechnique",
+            "Salle Jean Lascoux (CPHT, aile0, 1er étage)": "Jean Lascoux room (CPHT, wing 0, 1st floor)",
+            "Jean Lascoux (CPHT aile0)": "Jean Lascoux room (CPHT, wing 0)",
+            "Jean Lascoux (CPHT, aile0)": "Jean Lascoux room (CPHT, wing 0)",
+            "Amphi Becquerel - Ecole polytechnique": "Becquerel lecture theatre - École polytechnique",
+            "École polytechnique - amphithéatre Becquerel": "École polytechnique - Becquerel lecture theatre",
+            "Amphi Cauchy - Ecole polytechnique": "Cauchy lecture theatre - École polytechnique",
+            "amphithéâtre Curie - Ecole polytechnique": "Curie lecture theatre - École polytechnique",
+            "Amphi Faure - Ecole polytechnique": "Faure lecture theatre - École polytechnique",
+            "Amphi Sauvy - Ecole polytechnique": "Sauvy lecture theatre - École polytechnique",
+            "Salle mur d'image de la Maison de la Simulation": "Video wall room, Maison de la Simulation",
+            "CentraleSupelec - bâtiment Eiffel - amphi VI.005 - espace Vivant": "CentraleSupélec - Eiffel building - lecture theatre VI.005 - espace Vivant",
+            # Event descriptions (generic ones only; thesis and talk titles
+            # stay in their original language)
+            "Exposé dans le cadre du séminaire HPC@Maths.": "Talk in the HPC@Maths seminar.",
+            "Exposé du Séminaire HPC@Maths": "Talk in the HPC@Maths seminar.",
+            "Évènement dans le cadre du séminaire HPC@Maths.": "Event in the HPC@Maths seminar.",
+            "Exposé d'informatique quantique dans le cadre du séminaire HPC@Maths.": "Talk on quantum computing in the HPC@Maths seminar.",
+            "Exposé de Vincent Perrier dans le cadre du séminaire HPC@Maths.": "Talk by Vincent Perrier in the HPC@Maths seminar.",
+            "Exposé de Pierre Matalon dans le cadre du séminaire HPC@Maths.": "Talk by Pierre Matalon in the HPC@Maths seminar.",
+            "Exposé de Philippe Moireau dans le cadre du séminaire HPC@Maths.": "Talk by Philippe Moireau in the HPC@Maths seminar.",
+            "Exposé d'Emmanuel Franck dans le cadre du séminaire HPC@Maths.": "Talk by Emmanuel Franck in the HPC@Maths seminar.",
+            "Exposé de Josselin Massot dans le cadre du séminaire HPC@Maths.": "Talk by Josselin Massot in the HPC@Maths seminar.",
+            "Exposé conjoint du Séminaire HPC@Maths et du Séminaire du Pôle Analyse du CMAP (https://cmap.ip-paris.fr/seminaires/seminaire-du-pole-analyse)": "Joint talk of the HPC@Maths seminar and the seminar of the CMAP Analysis group (https://cmap.ip-paris.fr/seminaires/seminaire-du-pole-analyse)",
+            "Soutenance d'Habilitation à Diriger des Recherches": "Habilitation à Diriger des Recherches (HDR) defence",
+            "Collaboration entre le CMAP (HPC@Maths), le CEA-SGLS (et le réseau AllegrIA) et la Maison de la Simulation": "Collaboration between CMAP (HPC@Maths), CEA-SGLS (and the AllegrIA network) and the Maison de la Simulation",
+            "Série d'exposés scientifiques sur les activités plasmas et raréfié de l'équipe et ses collaborateurs dans le cadre du projet CIEDS OPEN NUM DEF ouverts plus largement dans le cadre du séminaire HPC@Maths": "Series of scientific talks on the plasma and rarefied-flow activities of the team and its collaborators, within the CIEDS OPEN NUM DEF project and open to the wider audience of the HPC@Maths seminar",
+            "Série d'exposés scientifiques sur les activités plasmas de l'équipe et ses collaborateurs dans le cadre du projet CIEDS OPEN-NUM-DEF ouverts plus largement dans le cadre du séminaire HPC@Maths": "Series of scientific talks on the plasma activities of the team and its collaborators, within the CIEDS OPEN-NUM-DEF project and open to the wider audience of the HPC@Maths seminar",
+            "Série d'exposés scientifiques sur les activités diphasiques de l'équipe et ses collaborateurs dans le cadre du projet CIEDS OPEN-NUM-DEF ouverts plus largement dans le cadre du séminaire HPC@Maths": "Series of scientific talks on the two-phase flow activities of the team and its collaborators, within the CIEDS OPEN-NUM-DEF project and open to the wider audience of the HPC@Maths seminar",
+            "Série d'exposés scientifiques sur les activités diphasiques de l'équipe et ses collaborateurs dans le cadre du projet CIEDS OPEN NUM DEF ouverts plus largement dans le cadre du séminaire HPC@Maths": "Series of scientific talks on the two-phase flow activities of the team and its collaborators, within the CIEDS OPEN NUM DEF project and open to the wider audience of the HPC@Maths seminar",
+            # Member positions
+            "chercheur": "researcher",
+            "Chargée de recherche": "research scientist",
+            "professeur": "professor",
+            "enseignant-chercheur": "faculty member",
+            "Enseignant-chercheur": "faculty member",
+            "ingénieur de recherche": "research engineer",
+            "Ingénieure": "engineer",
+            "Ingénieure Valorisation": "technology transfer engineer",
+            "Cheffe de projet": "project manager",
+            "post-doctorant": "postdoctoral researcher",
+            "doctorant": "PhD student",
+            "doctorante": "PhD student",
+        },
+    },
+}
 
 # LOGOS = os.listdir('content/images/logo')
 # LOGOS.sort()
