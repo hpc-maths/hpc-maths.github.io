@@ -1,0 +1,32 @@
+:title: PhD defence Elise Fressart
+:category: event
+:date: 2026-12-16 14:00
+:place: Amphi Cauchy - Ecole polytechnique
+:shortdescription: Calcul quantique et calcul haute performance pour la méthode des éléments finis
+
+.. class:: center
+
+
+:Title: **Calcul quantique et calcul haute performance pour la méthode des éléments finis**
+:Abstract: La résolution numérique d'équations aux dérivées partielles (EDPs) est au coeur de nombreuses applications scientifiques et industrielles. Elle implique souvent l'inversion d'un système linéaire qui peut s'avérer particulièrement coûteuse en ressources et en temps de calcul. Le recours au calcul haute performance (HPC) devient nécessaire pour les problèmes impliquant de nombreux degrés de liberté. Le calcul quantique, en se basant sur des propriétés de la mécanique quantique, offre des alternatives prometteuses, parmi lesquelles on trouve les algorithmes quantiques de résolution de systèmes linéaires (QLSSs). Cette thèse explore ces deux paradigmes de calcul, dans le but d'accélérer la simulation des EDPs, notamment pour l'électromagnétisme. La première contribution est l'intégration d'un QLSS dans un schéma de raffinement de maillage adaptatif, c'est à dire, un schéma qui optimise l'allocation des ressources en raffinant itérativement le maillage dans les zones à forte erreur. La deuxième contribution concerne le préconditionnement d'un algorithme quantique de résolution de systèmes linéaires. L'objectif est de construire un système pour lequel le solveur est plus efficace. Le préconditionneur utilisé est issu de la décomposition de domaine qui sépare un gros problème en sous-problèmes de plus petites tailles. Après avoir reformulé le préconditionneur dans une forme adaptée au paradigme quantique, le coût asymptotique du solveur est établi. Enfin, dans une dernière contribution, les performances de préconditionneurs pour l'équation de Maxwell harmonique sont étudiées sur des architectures parallèles. Ces travaux contribuent au développement de méthodes efficaces pour la résolution d'équations aux dérivées partielles, tant sur des architectures HPC que sur des ordinateurs quantiques, actuels et futurs.
+
+
+*Sous la direction de Marc Massot, Nicole Spillane et Michel Nowak (Thales).*
+
+La soutenance aura lieu dans l'amphithéâtre Cauchy à l'École polytechnique le mercredi 16 décembre à 14h00.
+
+
+Le jury sera composé de :
+
+- Yvon Maday, Sorbonne Université - Rapporteur
+- Daniel Peterseim, Université d'Augsbourg - Rapporteur
+- Thomas Ayral, École polytechnique - Examinateur
+- Marc Baboulin, Inria, Université Paris-Saclay - Examinateur
+- Christophe Geuzaine, Université de Liège - Examinateur
+- Yassine Hamoudi, CNRS, Université de Bordeaux - Examinateur
+- Nicole Spillane, CNRS, Université Paris-Saclay - Co-directrice de thèse
+- Marc Massot, École polytechnique - Directeur de thèse (invité)
+- Michel Nowak, Thales - Encadrant de thèse (invité)
+
+
+La soutenance sera suivie d'un pot qui se tiendra dans la salle de conférence du CMAP.
